@@ -1,0 +1,23 @@
+{
+  "$schema": "../node_modules/@tauri-apps/api/schema/capabilities.schema.json",
+  "identifier": "main-capability",
+  "description": "Capability principal do NEXT - permite acesso a funcionalidades do sistema",
+  "windows": ["main"],
+  "permissions": [
+    "core:path",
+    "core:event",
+    "core:window",
+    "dialog:all",
+    "fs:read",
+    "fs:write",
+    "fs:copy-file",
+    "fs:create-dir",
+    "fs:read-dir",
+    "fs:remove-file",
+    "fs:remove-dir",
+    "shell:open",
+    "notification:all",
+    "dialog:open",
+    "dialog:save"
+  ]
+}

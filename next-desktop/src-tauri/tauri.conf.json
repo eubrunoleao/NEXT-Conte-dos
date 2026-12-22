@@ -1,0 +1,43 @@
+{
+  "$schema": "https://api.tauri.app/schema/v2",
+  "productName": "NEXT",
+  "version": "1.0.0",
+  "identifier": "com.bruno.next",
+  "build": {
+    "frontendDist": "../public",
+    "devUrl": "http://localhost:3000",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "useCustomBuildCommand": false
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "NEXT - Plataforma de Estudos",
+        "width": 1200,
+        "height": 800,
+        "minWidth": 900,
+        "minHeight": 600,
+        "resizable": true,
+        "fullscreen": false,
+        "center": true,
+        "icon": "icons/icon.ico"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self' data: blob: filesystem: http: https: ws: wss:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; img-src 'self' data: blob:; font-src 'self' data:;"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "msi",
+    "icon": "icons/icon.ico",
+    "resources": [],
+    "externalBin": [],
+    "copyright": "© 2026 Bruno - Plataforma NEXT",
+    "category": "Education",
+    "shortDescription": "Plataforma pessoal de estudos para concursos públicos",
+    "longDescription": "NEXT é uma plataforma pessoal completa para preparação de concursos públicos, incluindo dashboard, concursos, disciplinas, biblioteca de questões, simulados, planejamento de estudos, anotações e estatísticas.",
+    "debounceMs": 1500
+  }
+}

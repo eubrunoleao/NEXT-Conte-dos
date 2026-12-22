@@ -30,8 +30,8 @@ try {
         $commitMsg = "Auto-sync: $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
         git commit -m $commitMsg
         
-        # Push to origin
-        git push origin main 2>&1 | ForEach-Object { Write-Log $_ }
+        # Push to origin (branch master)
+        git push origin master 2>&1 | ForEach-Object { Write-Log $_ }
         
         Write-Log "Sync concluído com sucesso"
     } else {

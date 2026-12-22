@@ -1,0 +1,13 @@
+{
+  "name": "next-desktop",
+  "productName": "NEXT",
+  "version": "1.0.0",
+  "description": "NEXT - Plataforma pessoal de estudos para concursos públicos (Desktop)",
+  "private": true,
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "postinstall": "tauri info"
+  },
+  "dependencies": {}
+}

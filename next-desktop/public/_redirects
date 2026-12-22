@@ -1,0 +1,5 @@
+# Redirecionar raiz para dashboard (o middleware cuida do login)
+/   /dashboard  302
+
+# Forçar HTTPS (Cloudflare Pages já faz isso automaticamente, mas deixamos explícito)
+http://*  https://plataforma-concurso.seu-dominio.com.br/:splat  301

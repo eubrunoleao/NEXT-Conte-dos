@@ -1,0 +1,35 @@
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/login
+  Cache-Control: no-store
+
+/cadastro
+  Cache-Control: no-store
+
+/dashboard/*
+  Cache-Control: no-store
+
+/concursos/*
+  Cache-Control: no-store
+
+/questoes/*
+  Cache-Control: no-store
+
+/simulados/*
+  Cache-Control: no-store
+
+/planejamento/*
+  Cache-Control: no-store
+
+/anotacoes/*
+  Cache-Control: no-store
+
+/estatisticas/*
+  Cache-Control: no-store
+
+/configuracoes/*
+  Cache-Control: no-store

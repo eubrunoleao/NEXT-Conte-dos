@@ -1,0 +1,14 @@
+name = "plataforma-concurso"
+compatibility_date = "2026-12-22"
+
+[pages]
+build_command = "npm run build"
+build_directory = "out"
+
+[env.production]
+NEXT_PUBLIC_SUPABASE_URL = "https://seu-projeto.supabase.co"
+NEXT_PUBLIC_SUPABASE_ANON_KEY = "sua-chave-anona-do-supabase"
+
+[env.preview]
+NEXT_PUBLIC_SUPABASE_URL = "https://seu-projeto.supabase.co"
+NEXT_PUBLIC_SUPABASE_ANON_KEY = "sua-chave-anona-do-supabase"
